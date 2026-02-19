@@ -1,0 +1,57 @@
+TC-UI-001 — User is able to book a room with valid data
+
+Preconditions:
+- Application is opened.
+- Any room details page is opened.
+- An available date range is selected in the booking calendar.
+
+Steps:
+1. Click the "Reserve Now" button.
+2. Enter a valid value into the "Firstname" field (3–18 characters).
+3. Enter a valid value into the "Lastname" field (3–30 characters).
+4. Enter a valid value into the "Email" field (well-formed email address).
+5. Enter a valid value into the "Phone" field (11–21 digits).
+6. Click the "Reserve Now" button.
+
+Expected result:
+- The "Booking Confirmed" block is displayed.
+- The selected booking dates are displayed in the "Booking Confirmed" block.
+
+------------------------------------------------------------
+
+TC-UI-002 — User is not able to book a room with invalid data
+
+Preconditions:
+- Application is opened.
+- Any room details page is opened.
+- An available date range is selected in the booking calendar.
+
+Steps:
+1. Click the "Reserve Now" button.
+2. Enter a value shorter than 3 characters into the "Firstname" field.
+3. Leave the "Lastname" field empty.
+4. Enter an invalid value into the "Email" field.
+5. Enter a value shorter than 11 characters into the "Phone" field.
+6. Click the "Reserve Now" button.
+
+Expected result:
+- Booking is not confirmed.
+- Validation error messages are displayed for invalid fields.
+
+------------------------------------------------------------
+
+TC-UI-003 — Previously booked dates are displayed as "Unavailable" in the booking calendar
+
+Preconditions:
+- Application is opened.
+- Any room details page is opened.
+- A booking exists for the selected room and date range.
+
+Steps:
+1. Open the booking calendar.
+2. Navigate to the previously booked date range.
+3. Observe the booked date range in the calendar.
+
+Expected result:
+- The previously booked date range is displayed with the "Unavailable" status.
+- The previously booked date range cannot be selected for a new booking.
